@@ -5,5 +5,5 @@ management:
         include: "*"
 
 ecommerce:
-  company: My E-Commerce team
+  company: My E-Commerce xteam
   environment: development
