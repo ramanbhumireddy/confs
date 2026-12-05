@@ -5,5 +5,5 @@ management:
         include: health,info,refresh
 
 ecommerce:
-  company: My E-Commerce bxteam
+  company: My E-Commerce ram
   environment: development
