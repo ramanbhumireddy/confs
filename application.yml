@@ -5,5 +5,5 @@ management:
         include: health,info
 
 ecommerce:
-  company: My E-Commerce
+  company: My E-Commerce Update
   environment: development
