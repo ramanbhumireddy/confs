@@ -2,8 +2,8 @@ management:
   endpoints:
     web:
       exposure:
-        include: "*"
+        include: health,info,refresh
 
 ecommerce:
-  company: My E-Commerce xteam
+  company: My E-Commerce bxteam
   environment: development
