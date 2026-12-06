@@ -5,5 +5,5 @@ management:
         include: health,info,refresh
 
 ecommerce:
-  company: My E-Commerce ram
+  company: My E-Commerce docker
   environment: development
