@@ -5,5 +5,5 @@ management:
         include: health,info,refresh
 
 ecommerce:
-  company: My E-Commerce docker
+  company: My E-Commerce dctest
   environment: development
